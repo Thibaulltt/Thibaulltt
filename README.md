@@ -9,5 +9,5 @@ I recently made two publications:
 
 ----
 
-You can also find me on [mastodon.online](https://mastodon.online/@thibaulltt), [GitHub](https://www.github.com/thibaulltt) or [GitLab](https://gitlab.com/thibaulltt).
+You can find me on [mastodon.online](https://mastodon.online/@thibaulltt), [GitHub](https://www.github.com/thibaulltt), [Codeberg](https://www.codeberg.org/thibaulltt) or [GitLab](https://gitlab.com/thibaulltt).
 
